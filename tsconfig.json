@@ -24,6 +24,7 @@
   },
   "include": [
     "next-env.d.ts",
+    "src/r3f.d.ts",
     "**/*.ts",
     "**/*.tsx",
     ".next/types/**/*.ts",
